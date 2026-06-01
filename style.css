@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 5px;
+}
+
+#display {
+    grid-column: span 4;
+    height: 80px;
+    background: #222;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 1.5rem;
+}
